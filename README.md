@@ -7,6 +7,7 @@
 
 Tiện ích siêu nhẹ (**≈ 9 KB**, viết bằng **C++** thuần Win32 API, không phụ thuộc CRT) tự động căn giữa các biểu tượng ứng dụng trên thanh Taskbar của Windows 10.
 
+![alt text](https://markdownviewer.pages.dev/api/image/yX50GH_TbOPoNYsdkYQ6xBu9)
 ---
 
 ## ✨ Tính năng nổi bật
