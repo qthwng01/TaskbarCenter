@@ -14,6 +14,7 @@ Tiện ích siêu nhẹ (**≈ 9 KB**, viết bằng **C++** thuần Win32 API, 
 - **Siêu nhẹ.**
 - **System Tray.** 
 - **Auto Restore.**
+- **Tự sắp xếp khi mở thêm ứng dụng.**
 
 ---
 
