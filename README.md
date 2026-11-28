@@ -20,7 +20,7 @@ Tiện ích siêu nhẹ (**≈ 9 KB**, viết bằng **C++** thuần Win32 API, 
 
 ## 🚀 Cách sử dụng
 
-1. Chạy tệp `bin\TaskbarCenter.exe` — biểu tượng tiện ích sẽ xuất hiện dưới khay hệ thống (System Tray).
+1. Chạy tệp `TaskbarCenter.exe` — biểu tượng tiện ích sẽ xuất hiện dưới khay hệ thống (System Tray).
 2. Chuột phải vào biểu tượng để sử dụng các tùy chọn:
    - **Khởi động cùng Windows:** Tự động chạy ngầm mỗi khi mở máy.
    - **Tạm dừng:** Tạm ngưng việc căn giữa và đưa icon về vị trí mặc định.
